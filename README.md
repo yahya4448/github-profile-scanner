@@ -150,43 +150,6 @@ Accédez à `http://localhost:8080`
 
 ---
 
-## 🌐 Déploiement sur Internet
-
-### ⚡ Railway (Recommandé - Tout-en-un)
-
-```bash
-# 1. Installer Railway CLI
-npm install -g @railway/cli
-
-# 2. Se connecter
-railway login
-
-# 3. Déployer (Railway détecte docker-compose.yml)
-railway init
-railway up
-```
-
-✅ Instant deployment! Railway gère tout:
-- Construction des images Docker
-- Exposition des URLs publiques
-- Auto-scaling
-- Monitoring
-
-### 📦 Vercel + Railway
-
-**Frontend sur Vercel** (plus rapide):
-```bash
-vercel --prod
-```
-
-**APIs sur Railway**:
-```bash
-railway up
-```
-
-👉 Guide complet: Voir [DEPLOIEMENT_RAPIDE.md](./DEPLOIEMENT_RAPIDE.md)
-
----
 
 ## 🔄 Flux de Requête
 
@@ -241,19 +204,6 @@ railway up
 
 ---
 
-## 🔐 Variables d'Environnement
-
-Créez un fichier `.env` (ignoré par git):
-
-```env
-# Production
-FLASK_ENV=production
-DEBUG=false
-
-# GitHub API (optionnel pour plus de requêtes)
-GITHUB_TOKEN=votre_token_github
-```
-
 ---
 
 ## 📈 Performance & Limites
@@ -304,7 +254,6 @@ curl http://localhost:5001/inspect/torvalds
 **Cause:** API n'a pas CORS activé  
 **Solution:** Vérifiez `from flask_cors import CORS; CORS(app)` dans API A
 
-Voir [LANCEMENT.md](./LANCEMENT.md) pour plus
 
 ---
 
@@ -333,48 +282,14 @@ Découvrez les statistiques GitHub d'un utilisateur
 └─ Distribution: Python(25) JavaScript(15) TypeScript(5)
 ```
 
----
-
-## 🤝 Contribution
-
-Les contributions sont bienvenues! 
-
-```bash
-# Fork le projet
-# Créez une branche (git checkout -b feature/amazing-feature)
-# Committez (git commit -m 'Add amazing feature')
-# Poussez (git push origin feature/amazing-feature)
-# Ouvrez une Pull Request
-```
-
----
-
-## 📄 License
-
-Ce projet est sous license MIT - voir [LICENSE](./LICENSE) file pour détails
-
----
-
-## 👤 À Propos
-
-Créé par des passionnés de code et d'architecture logicielle.
-
-🌟 Si vous aimez ce projet, n'hésitez pas à laisser une étoile!
-
----
-
 ## 📞 Support & Questions
 
-- 📖 Consultez la [Documentation Complète](./ARCHITECTURE.md)
-- 🚀 Guide rapide: [DEPLOIEMENT_RAPIDE.md](./DEPLOIEMENT_RAPIDE.md)
-- 🐛 Problèmes? Voir [LANCEMENT.md](./LANCEMENT.md)
-- 💬 Questions? Ouvrez une Issue
+- 💬 Questions? email : medyahyakachi@gmail.com 
 
 ---
 
 <div align="center">
 
-**Fait avec ❤️ en utilisant Flask, Docker, et un peu de magie ✨**
 
 [⬆ Retour en haut](#-github-profile-scanner)
 
