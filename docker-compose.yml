@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:8080"
+    networks:
+      - github_scanner_network
+    depends_on:
+      - api_a
+    container_name: frontend
+
+  api_a:
+    build: ./api_a
+    ports:
+      - "5001:5000"
+    environment:
+      - FLASK_ENV=production
+    networks:
+      - github_scanner_network
+    depends_on:
+      - api_b
+    container_name: api_a
+
+  api_b:
+    build: ./api_b
+    ports:
+      - "5002:5000"
+    environment:
+      - FLASK_ENV=production
+    networks:
+      - github_scanner_network
+    depends_on:
+      - api_c
+    container_name: api_b
+
+  api_c:
+    build: ./api_c
+    ports:
+      - "5003:5000"
+    environment:
+      - FLASK_ENV=production
+    networks:
+      - github_scanner_network
+    container_name: api_c
+
+networks:
+  github_scanner_network:
+    driver: bridge

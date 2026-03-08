@@ -1,0 +1,62 @@
+# ===== IGNORER TOUT PAR DÉFAUT =====
+*
+!.git
+!.gitignore
+
+# ===== GARDER LES FICHIERS ESSENTIELS =====
+!README.md
+!docker-compose.yml
+
+# ===== GARDER LES DOSSIERS API ET FRONTEND =====
+!api_a/
+!api_a/**
+!api_b/
+!api_b/**
+!api_c/
+!api_c/**
+!frontend/
+!frontend/**
+
+# ===== EXCLURE LES FICHIERS INDÉSIRABLES MÊME DANS api/ ET frontend/ =====
+api_a/__pycache__/
+api_a/*.pyc
+api_a/.Python
+api_a/venv/
+api_a/ENV/
+api_a/env/
+api_a/.env
+
+api_b/__pycache__/
+api_b/*.pyc
+api_b/.Python
+api_b/venv/
+api_b/ENV/
+api_b/env/
+api_b/.env
+
+api_c/__pycache__/
+api_c/*.pyc
+api_c/.Python
+api_c/venv/
+api_c/ENV/
+api_c/env/
+api_c/.env
+
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.env.local
+
+# ===== IGNORER LES DOSSIERS INUTILES =====
+yy/
+screenshot/
+venv/
+.vscode/
+.idea/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+archive/
+

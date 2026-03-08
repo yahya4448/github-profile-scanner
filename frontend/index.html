@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 GitHub Profile Scanner</h1>
+            <p>Découvrez les statistiques GitHub d'un utilisateur</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <input 
+                    type="text" 
+                    id="usernameInput" 
+                    placeholder="Entrez un username GitHub..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn" onclick="searchUser()">Analyser</button>
+            </div>
+
+            <div id="loadingSpinner" class="spinner hidden"></div>
+
+            <div id="errorMessage" class="error-message hidden"></div>
+
+            <div id="resultsSection" class="results-section hidden">
+                <div class="profile-card">
+                    <h2 id="resultUsername"></h2>
+                    <div id="resultSummary" class="summary"></div>
+                    <div id="resultStats" class="statistics"></div>
+                </div>
+
+                <button class="reset-btn" onclick="resetForm()">Nouvelle recherche</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by API A, API B & API C</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
