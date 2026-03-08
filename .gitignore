@@ -5,7 +5,16 @@
 
 # ===== GARDER LES FICHIERS ESSENTIELS =====
 !README.md
+!ARCHITECTURE.md
+!DEPLOIEMENT.md
+!DEPLOIEMENT_RAPIDE.md
+!RESUME_MODIFICATIONS.md
+!LANCEMENT.md
+!RAILWAY_GUIDE.md
 !docker-compose.yml
+!vercel.json
+!start.sh
+!Procfile
 
 # ===== GARDER LES DOSSIERS API ET FRONTEND =====
 !api_a/
