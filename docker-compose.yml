@@ -1,27 +1,17 @@
 version: '3.8'
 
 services:
-  frontend:
-    build: ./frontend
+  api_c:
+    build: ./api_c
     ports:
-      - "8080:8080"
-    networks:
-      - github_scanner_network
-    depends_on:
-      - api_a
-    container_name: frontend
-
-  api_a:
-    build: ./api_a
-    ports:
-      - "5001:5000"
+      - "5003:5000"
     environment:
       - FLASK_ENV=production
     networks:
       - github_scanner_network
-    depends_on:
-      - api_b
-    container_name: api_a
+    expose:
+      - "5000"
+    container_name: api_c
 
   api_b:
     build: ./api_b
@@ -31,19 +21,33 @@ services:
       - FLASK_ENV=production
     networks:
       - github_scanner_network
-    depends_on:
-      - api_c
+    expose:
+      - "5000"
     container_name: api_b
 
-  api_c:
-    build: ./api_c
+  api_a:
+    build: ./api_a
     ports:
-      - "5003:5000"
+      - "5001:5000"
     environment:
       - FLASK_ENV=production
     networks:
       - github_scanner_network
-    container_name: api_c
+    expose:
+      - "5000"
+    container_name: api_a
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:8080"
+    networks:
+      - github_scanner_network
+    expose:
+      - "8080"
+    container_name: frontend
+    environment:
+      - API_URL=http://api_a:5000
 
 networks:
   github_scanner_network:
