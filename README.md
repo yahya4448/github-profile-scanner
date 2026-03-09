@@ -138,18 +138,6 @@ Accédez à `http://localhost:8080`
 
 ---
 
-## 📚 Documentation Complète
-
-| Document | Description |
-|----------|------------|
-| **[ARCHITECTURE.md](./ARCHITECTURE.md)** | Vue d'ensemble technique complète |
-| **[DEPLOIEMENT.md](./DEPLOIEMENT.md)** | Guide de déploiement détaillé (Vercel, Railway, Heroku) |
-| **[DEPLOIEMENT_RAPIDE.md](./DEPLOIEMENT_RAPIDE.md)** | Déployer en 10 minutes ⚡ |
-| **[LANCEMENT.md](./LANCEMENT.md)** | Guide local et troubleshooting |
-| **[RESUME_MODIFICATIONS.md](./RESUME_MODIFICATIONS.md)** | Tous les changements apportés |
-
----
-
 
 ## 🔄 Flux de Requête
 
